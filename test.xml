@@ -1,0 +1,5 @@
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><item><sparkle:version>0.3.2</sparkle:version><sparkle:channel>test</sparkle:channel><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><description>Лабораторный кандидат. Только синтетические данные. Клиентский допуск не пройден.</description><xraygptStorageEpoch>1</xraygptStorageEpoch><xraygptArchitecture>arm64</xraygptArchitecture><xraygptBundleIdentifier>org.xraygpt.lab</xraygptBundleIdentifier><xraygptFromVersion>0.3.1</xraygptFromVersion><enclosure url="https://github.com/GinaliArseny/XrayGPT-downloads/releases/download/lab-v0.3.2/XrayGPT-Lab-0.3.2-arm64.dmg" length="71277364" type="application/octet-stream" sparkle:edSignature="Sr/Dmc+5kUD4Dn3Q0o46NaSU5/3NN6OWqbb9xNGhl1nGgLtPaIpD+u08hNWLf5YFpJDQSxRygp29wpK06xpOCQ==" /></item></channel></rss>
+<!-- sparkle-signatures:
+edSignature: UuZLPtNgRJrAnB1kZMznUlVah/ddFVrwBeUMRy9zNPI8BQ0AoqPhW/S7mJNqCCl5Dai6hnU62Vigy+kG7JvLDw==
+length: 939
+-->
